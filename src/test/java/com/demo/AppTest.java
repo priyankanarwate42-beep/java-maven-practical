@@ -11,7 +11,7 @@ class AppTest {
 
 	App app = new App();
 	
-	assertEqual(10, app.add(5, 5));
+	assertEquals(10, app.add(5, 5));
 
     }
 }
